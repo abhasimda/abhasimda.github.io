@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>libvio免费追剧入口_在线追剧资源导航_高清影视剧观看指南</title>
+<meta name="description" content="libvio免费追剧入口提供高清影视剧在线观看指引、热播剧集、题材分类与播放设备建议，帮助你快速找到合适的追剧入口，轻松享受流畅观影体验。">
+<meta name="keywords" content="libvio免费追剧入口,在线追剧,高清影视,追剧指南,剧集资源">
+<style>
+:root{
+  --primary:#1f5fd6;
+  --primary-dark:#14408f;
+  --accent:#f05a48;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --text:#1b2333;
+  --muted:#5d6b85;
+  --line:#dfe6f2;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(24,48,96,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,2.2vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+section{width:min(1120px,92%);margin:0 auto;padding:3.2rem 0;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h2{font-size:clamp(1.45rem,3.4vw,2rem);}
+h3{font-size:clamp(1.05rem,2.4vw,1.25rem);}
+p{margin:0 0 1em;color:var(--muted);}
+.hero h1,.hero p{color:#fff;}
+.see{display:none;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  width:min(1120px,92%);margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:.7rem 0;gap:1rem;
+}
+.logo{
+  font-size:clamp(1.05rem,2.4vw,1.3rem);font-weight:800;
+  color:var(--primary-dark);letter-spacing:.5px;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.85rem;height:.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:inline-block;
+}
+.nav-links{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center;flex-wrap:wrap;}
+.nav-links a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--text);transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#eaf1ff;color:var(--primary-dark);}
+.nav-links a.active{background:var(--primary);color:#fff;}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:38px;font-size:1.2rem;cursor:pointer;color:var(--primary-dark);
+}
+.menu-toggle:focus-visible{outline:2px solid var(--primary);outline-offset:2px;}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 460px at 82% 8%,rgba(240,90,72,.5),transparent 60%),
+    linear-gradient(135deg,#14306e,#1f5fd6 62%,#2f79e8);
+  color:#fff;width:100%;max-width:none;
+  padding:4rem 0 3.4rem;
+}
+.hero-inner{width:min(1120px,92%);margin:0 auto;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.hero .eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,4.6vw,2.7rem);}
+.hero p{color:rgba(255,255,255,.9);max-width:46ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem;}
+.btn{
+  display:inline-block;padding:.68rem 1.4rem;border-radius:999px;font-weight:600;
+  border:none;cursor:pointer;font-size:.94rem;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:#fff;color:var(--primary-dark);}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.5);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.22);}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(4px);
+}
+.hero-card img{border-radius:10px;aspect-ratio:16/9;object-fit:cover;}
+.hero-card p{margin:.7rem 0 0;font-size:.86rem;color:rgba(255,255,255,.85);}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin:-2.2rem auto 0;width:min(1120px,92%);position:relative;z-index:6;
+}
+.stat{
+  background:var(--card);border-radius:var(--radius);padding:1.1rem;text-align:center;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.stat strong{display:block;font-size:1.5rem;color:var(--primary-dark);}
+.stat span{font-size:.82rem;color:var(--muted);}
+
+/* generic cards */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px rgba(24,48,96,.14);}
+.card h3{color:var(--primary-dark);}
+.card .tag{
+  display:inline-block;font-size:.75rem;padding:.1rem .6rem;border-radius:999px;
+  background:#eaf1ff;color:var(--primary-dark);margin-bottom:.6rem;
+}
+
+/* search + filter */
+.toolbar{
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.toolbar input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.6rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-family:inherit;font-size:.95rem;color:var(--text);
+}
+.toolbar input[type="search"]:focus{outline:2px solid var(--primary);border-color:var(--primary);}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.38rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.chip:hover,.chip:focus-visible{border-color:var(--primary);color:var(--primary-dark);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.empty-note{
+  display:none;margin:1rem 0;padding:1rem;border-radius:10px;
+  background:#fff3f0;border:1px solid #ffd6cd;color:#a83a26;font-size:.9rem;
+}
+
+/* list items */
+.media-list{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr);}
+.media-item{
+  display:flex;gap:.9rem;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;padding:.8rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s;
+}
+.media-item:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(24,48,96,.13);}
+.media-item img{width:120px;flex:0 0 120px;aspect-ratio:4/5;object-fit:cover;border-radius:10px;}
+.media-item h3{margin:0 0 .3rem;font-size:1rem;}
+.media-item p{font-size:.86rem;margin-bottom:.4rem;}
+.meta{display:flex;gap:.6rem;font-size:.78rem;color:var(--muted);flex-wrap:wrap;}
+.actions{display:flex;gap:.5rem;margin-top:.5rem;}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.28rem .6rem;
+  font-size:.78rem;cursor:pointer;color:var(--muted);font-family:inherit;transition:.2s;
+}
+.mini:hover,.mini:focus-visible{border-color:var(--primary);color:var(--primary-dark);}
+.mini.liked{background:#fff0ee;border-color:#ffc7bd;color:#c8402a;}
+.mini.saved{background:#eef6ff;border-color:#bcd8ff;color:var(--primary-dark);}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:1.1rem;grid-template-columns:repeat(2,1fr);}
+.step{
+  counter-increment:step;position:relative;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.2rem 1.2rem 1.2rem;
+  box-shadow:var(--shadow);
+}
+.step::before{
+  content:counter(step,decimal-leading-zero);
+  display:block;font-weight:800;color:var(--primary);font-size:1rem;margin-bottom:.3rem;
+  letter-spacing:1px;
+}
+
+/* device / table */
+.table-wrap{overflow-x:auto;background:var(--card);border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow);}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.9rem;}
+th,td{padding:.8rem .95rem;text-align:left;border-bottom:1px solid var(--line);color:var(--muted);}
+th{background:#eef3fd;color:var(--primary-dark);font-weight:700;}
+tr:last-child td{border-bottom:none;}
+
+/* faq */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;box-shadow:var(--shadow);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.97rem;font-weight:600;color:var(--text);
+  display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:focus-visible{outline:2px solid var(--primary);outline-offset:-2px;}
+.faq-q .plus{color:var(--primary);transition:transform .2s;flex:0 0 auto;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.1rem 1rem;margin:0;font-size:.9rem;}
+
+/* footer */
+.site-footer{
+  background:linear-gradient(160deg,#12264f,#1b3d86);color:#dbe4f7;margin-top:2rem;
+  padding:2.6rem 0 1.6rem;
+}
+.footer-inner{width:min(1120px,92%);margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p,.site-footer a{color:#c3d2ef;font-size:.88rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+.site-footer a:hover,.site-footer a:focus{color:#fff;text-decoration:underline;}
+.copy{
+  width:min(1120px,92%);margin:1.8rem auto 0;padding-top:1.1rem;
+  border-top:1px solid rgba(255,255,255,.18);font-size:.8rem;color:#a9bee6;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b2333;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+  box-shadow:0 10px 24px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:80;
+  width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--primary);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(31,95,214,.4);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--primary-dark);}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;align-items:stretch;gap:0;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 4%;
+  }
+  .nav-links.open{max-height:420px;padding:.6rem 4% 1rem;}
+  .nav-links a{padding:.7rem .4rem;border-radius:8px;}
+  .grid-3,.grid-2,.media-list,.steps,.footer-inner{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);margin-top:-1.4rem;}
+  .hero{padding:2.6rem 0 2.2rem;}
+  .media-item img{width:88px;flex:0 0 88px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>libvio免费追剧入口</div>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#guide">追剧指引</a></li>
+        <li><a href="#shows">热剧速览</a></li>
+        <li><a href="#genre">题材分类</a></li>
+        <li><a href="#device">设备建议</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div>
+      <span class="eyebrow">2026 剧集观看参考</span>
+      <h1>libvio免费追剧入口，让每一次追剧都有章可循</h1>
+      <p>想合法、顺畅地看剧，先要了解入口的选择方式。这里整理 libvio免费追剧入口的常见使用思路、剧集类型与设备搭配建议，帮助你在碎片时间里快速锁定想看的内容。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#guide">查看追剧指引</a>
+        <a class="btn btn-ghost" href="#shows">浏览热剧速览</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=80" alt="坐在沙发上用平板观看高清影视剧集的场景">
+      <p>大屏与移动端配合，是当前追剧体验的主流方式。</p>
+    </div>
+  </div>
+</section>
+
+<div class="stats" aria-label="站点数据概览">
+  <div class="stat"><strong>8</strong><span>常见题材分类</span></div>
+  <div class="stat"><strong>12</strong><span>观看设备建议</span></div>
+  <div class="stat"><strong>5</strong><span>追剧步骤指引</span></div>
+  <div class="stat"><strong>40+</strong><span>剧集资讯文章</span></div>
+</div>
+
+<section id="guide">
+  <h2>追剧入口怎么选：从需求出发的五步法</h2>
+  <p>很多人搜索 libvio免费追剧入口，真正想解决的其实是三个问题：内容全不全、播放顺不顺、用起来安不安心。把这三个问题拆开，入口的选择就有了清晰的判断标准。下面的五步法适合大多数用户照搬使用。</p>
+  <div class="steps">
+    <div class="step">
+      <h3>明确观看目的</h3>
+      <p>先区分是追当季新剧、补完结老剧，还是只想找一部下饭短剧。目的不同，对入口的清晰度排序与更新时效要求完全不同。新剧更看重更新速度，老剧更看重剧集完整性。</p>
+    </div>
+    <div class="step">
+      <h3>梳理内容取向</h3>
+      <p>把常看题材列出来，例如都市、悬疑、古装、综艺、动漫。整理成清单后，再对照入口的分类导航是否结构清晰，能明显减少无效点击。</p>
+    </div>
+    <div class="step">
+      <h3>检查入口可用状态</h3>
+      <p>打开页面后观察加载速度、清晰度选项和播放列表结构。如果页面频繁跳转、提示信息含糊，就要谨慎对待，不轻易填写任何个人资料。</p>
+    </div>
+    <div class="step">
+      <h3>核对播放体验</h3>
+      <p>留意是否支持清晰度切换、倍速、字幕与选集连续播放。追剧时常遇到中途需要暂停的情况，能否记住播放进度会直接影响使用感受。</p>
+    </div>
+    <div class="step">
+      <h3>做好设备与环境准备</h3>
+      <p>移动端追剧注重流量与续航，大屏追剧注重网络稳定性。提前把设备、网络、屏幕时间安排好，追剧入口本身的使用体验会提升不少。</p>
+    </div>
+    <div class="step">
+      <h3>保留使用记录</h3>
+      <p>把常用的剧名、集数、题材标签记录下来，形成自己的观影清单。这样即使更换设备，也能在几分钟内恢复原先的追剧节奏。</p>
+    </div>
+  </div>
+  <p>需要提醒的是，任何影视观看都应尊重版权与平台规则。libvio免费追剧入口的相关信息以内容整理和体验参考为主，实际观看时请选择正规渠道，合理规划观看时间，避免影响正常作息。</p>
+</section>
+
+<section id="shows">
+  <h2>热剧速览与内容筛选</h2>
+  <p>下面是一份按题材组织的内容参考清单，涵盖都市、悬疑、古装、纪实等方向。你可以直接输入剧名关键词进行前端筛选，也可以点击标签查看同类内容。清单中的点赞与收藏按钮会即时反馈状态，方便你标记感兴趣的条目。</p>
+
+  <div class="toolbar">
+    <label class="see" for="searchBox">搜索剧集</label>
+    <input type="search" id="searchBox" placeholder="输入剧名、题材或关键词，例如：悬疑" autocomplete="off">
+    <div class="chips" role="group" aria-label="题材标签筛选">
+      <button class="chip active" data-tag="all" type="button">全部</button>
+      <button class="chip" data-tag="都市" type="button">都市</button>
+      <button class="chip" data-tag="悬疑" type="button">悬疑</button>
+      <button class="chip" data-tag="古装" type="button">古装</button>
+      <button class="chip" data-tag="纪实" type="button">纪实</button>
+      <button class="chip" data-tag="动漫" type="button">动漫</button>
+    </div>
+  </div>
+  <div class="empty-note" id="emptyNote">没有匹配的内容，请尝试更换关键词或选择“全部”标签。</div>
+
+  <div class="media-list" id="showList">
+    <article class="media-item" data-tag="都市" data-key="城市晚风 都市情感 通勤 职场">
+      <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=400&q=80" alt="都市夜景中的人物剪影，对应都市情感剧集主题">
+      <div>
+        <h3>城市晚风</h3>
+        <p>聚焦通勤与职场选择的都市情感剧，节奏舒缓，适合通勤路上分段观看。</p>
+        <div class="meta"><span>都市</span><span>24 集</span><span>2026 冬季</span></div>
+        <div class="actions">
+          <button class="mini like" type="button">赞 <b>128</b></button>
+          <button class="mini save" type="button">收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="media-item" data-tag="悬疑" data-key="第七码头 悬疑 推理 港口 反转">
+      <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=400&q=80" alt="暗色调码头与雾气场景，对应悬疑推理剧集氛围">
+      <div>
+        <h3>第七码头</h3>
+        <p>港口背景的推理悬疑剧，线索层层递进，适合连看两集以上的沉浸式体验。</p>
+        <div class="meta"><span>悬疑</span><span>16 集</span><span>2026 秋季</span></div>
+        <div class="actions">
+          <button class="mini like" type="button">赞 <b>96</b></button>
+          <button class="mini save" type="button">收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="media-item" data-tag="古装" data-key="长安雪 古装 权谋 成长 长剧">
+      <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?auto=format&fit=crop&w=400&q=80" alt="古建筑屋檐与雪景，对应古装权谋剧集画面">
+      <div>
+        <h3>长安雪</h3>
+        <p>以成长线为主轴的古装权谋剧，服化道考究，适合大屏观看细看场景。</p>
+        <div class="meta"><span>古装</span><span>40 集</span><span>2026 夏季</span></div>
+        <div class="actions">
+          <button class="mini like" type="button">赞 <b>157</b></button>
+          <button class="mini save" type="button">收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="media-item" data-tag="纪实" data-key="山野手记 纪实 自然 人文 旅行">
+      <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=400&q=80" alt="山林雾气中的阳光，对应自然人文纪实内容">
+      <div>
+        <h3>山野手记</h3>
+        <p>以拍摄者行走记录为主线的纪实内容，画面安静，适合作为背景陪伴式观看。</p>
+        <div class="meta"><span>纪实</span><span>10 集</span><span>2026 春季</span></div>
+        <div class="actions">
+          <button class="mini like" type="button">赞 <b>74</b></button>
+          <button class="mini save" type="button">收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="media-item" data-tag="动漫" data-key="纸上星球 动漫 青春 幻想 治愈">
+      <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=400&q=80" alt="星空与彩色光点，对应青春幻想动漫主题">
+      <div>
+        <h3>纸上星球</h3>
+        <p>青春幻想题材动画，画风清爽，章节短小，适合在零散时间观看。</p>
+        <div class="meta"><span>动漫</span><span>26 集</span><span>2026 夏季</span></div>
+        <div class="actions">
+          <button class="mini like" type="button">赞 <b>112</b></button>
+          <button class="mini save" type="button">收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="media-item" data-tag="都市" data-key="白日便利店 都市 生活流 治愈 群像">
+      <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=400&q=80" alt="便利店灯光与街道，对应都市生活流剧集氛围">
+      <div>
+        <h3>白日便利店</h3>
+        <p>群像式生活流都市剧，每集一个独立小故事，观看门槛低、情绪温和。</p>
+        <div class="meta"><span>都市</span><span>20 集</span><span>2026 秋季</span></div>
+        <div class="actions">
+          <button class="mini like" type="button">赞 <b>88</b></button>
+          <button class="mini save" type="button">收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="media-item" data-tag="悬疑" data-key="回声档案 悬疑 档案 双线叙事 烧脑">
+      <img src="https://images.unsplash.com/photo-1516534775068-ba3e7458af70?auto=format&fit=crop&w=400&q=80" alt="旧式档案与纸张细节，对应悬疑档案题材内容">
+      <div>
+        <h3>回声档案</h3>
+        <p>双线叙事结构，前几集铺垫较多，进入中段后节奏明显加快。</p>
+        <div class="meta"><span>悬疑</span><span>12 集</span><span>2026 冬季</span></div>
+        <div class="actions">
+          <button class="mini like" type="button">赞 <b>63</b></button>
+          <button class="mini save" type="button">收藏</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="media-item" data-tag="古装" data-key="青瓦巷 古装 家国 群像 长线">
+      <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=400&q=80" alt="远山与村落轮廓，对应古装家族群像剧集">
+      <div>
+        <h3>青瓦巷</h3>
+        <p>家族群像古装题材，人物关系复杂，建议边看边简单记录人物线。</p>
+        <div class="meta"><span>古装</span><span>36 集</span><span>2026 春季</span></div>
+        <div class="actions">
+          <button class="mini like" type="button">赞 <b>131</b></button>
+          <button class="mini save" type="button">收藏</button>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="genre">
+  <h2>按题材理解内容：五类观看需求解析</h2>
+  <p>选择与 libvio免费追剧入口相近的内容入口时，题材分类往往比“热门榜单”更有参考价值。下面按常见需求把内容分成五类，并给出对应的观看方式建议。</p>
+  <div class="grid grid-3">
+    <div class="card">
+      <span class="tag">都市情感</span>
+      <h3>贴近日常的共鸣感</h3>
+      <p>都市情感类内容节奏稳定，冲突集中但不激烈，适合下班后放松观看。建议选择单集 40 分钟左右的剧集，一次看一到两集，不影响休息。</p>
+    </div>
+    <div class="card">
+      <span class="tag">悬疑推理</span>
+      <h3>信息密度决定体验</h3>
+      <p>悬疑类内容对清晰度和字幕完整度要求更高，画面细节往往承担叙事功能。追剧入口的清晰度选项要优先确认，避免因画质损失错过伏笔。</p>
+    </div>
+    <div class="card">
+      <span class="tag">古装历史</span>
+      <h3>大屏与场景细节</h3>
+      <p>古装剧的服饰、建筑与场景是重要看点，建议使用电视端或大尺寸平板观看。播放前检查字幕字号设置，长篇剧集更要注意选集连续性。</p>
+    </div>
+    <div class="card">
+      <span class="tag">纪录人文</span>
+      <h3>适合陪伴式收看</h3>
+      <p>纪实类内容信息量大、情绪平缓，适合在做饭、整理房间时播放。选择时可优先看单集时长与旁白风格，找到自己适应的节奏。</p>
+    </div>
+    <div class="card">
+      <span class="tag">动画动漫</span>
+      <h3>节奏轻快、章节短</h3>
+      <p>动漫内容单集普遍较短，适合碎片时间。追剧时关注更新周期与季数结构，避免看到中途因分季而中断。</p>
+    </div>
+    <div class="card">
+      <span class="tag">综艺娱乐</span>
+      <h3>随时进入、随时退出</h3>
+      <p>综艺的结构相对松散，适合作为背景观看。选择入口时留意是否支持按片段播放与快速跳转，这能明显提升使用效率。</p>
+    </div>
+  </div>
+</section>
+
+<section id="device">
+  <h2>不同设备的追剧体验与设置建议</h2>
+  <p>同样的内容，在不同设备上的观看感受差别很大。以下的设备建议基于网络条件、屏幕尺寸与观看时长整理，帮助你在使用 libvio免费追剧入口相关服务时减少卡顿与不适应。</p>
+  <div class="table-wrap">
+    <table>
+      <caption class="see">不同观看设备的追剧建议对照</caption>
+      <thead>
+        <tr><th>设备类型</th><th>适合场景</th><th>画面建议</th><th>注意事项</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>智能手机</td><td>通勤、午休、睡前</td><td>标清至高清</td><td>优先使用稳定网络，注意单次观看时长</td></tr>
+        <tr><td>平板电脑</td><td>居家躺椅、出差途中</td><td>高清</td><td>关注屏幕支架角度与续航表现</td></tr>
+        <tr><td>笔记本电脑</td><td>书桌观看、多窗口处理</td><td>高清</td><td>适当调低后台程序以保障流畅度</td></tr>
+        <tr><td>智能电视</td><td>客厅长时段追剧</td><td>超清优先</td><td>建议有线或稳定无线网络连接</td></tr>
+        <tr><td>投影设备</td><td>夜间大屏观影</td><td>根据环境光调整</td><td>注意投影亮度与墙面反光影响</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="grid grid-2" style="margin-top:1.4rem">
+    <div class="card">
+      <h3>网络与缓冲设置</h3>
+      <p>追剧前用测速工具确认带宽，同时留意家中其他设备的占用情况。如果出现频繁缓冲，可先降低清晰度测试，再逐步调回。观看长剧集时尽量保持插电状态，减少因电量过低导致的中断。</p>
+    </div>
+    <div class="card">
+      <h3>护眼与时间管理</h3>
+      <p>长时间追剧容易造成视觉疲劳，建议每两集安排一次短暂休息，并适当调低屏幕亮度。夜间观看时开启柔和模式，减少强对比画面带来的刺激。合理安排观看时段，是长期追剧的基础。</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <h2>常见问题解答</h2>
+  <p>以下问题来自内容浏览与设备使用中的高频疑问，点击标题即可展开查看详细说明。</p>
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">libvio免费追剧入口的搜索关键词应该怎么输入？<span class="plus" aria-hidden="true">＋</span></button>
+      <div class="faq-a"><p>建议先输入核心关键词，再根据返回结果补充题材词或年份词，例如在关键词后追加“悬疑”“2026”“完结”等限定条件。这样能减少跳转次数，也便于快速判断内容是否符合需求。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">为什么有些剧集加载很慢？<span class="plus" aria-hidden="true">＋</span></button>
+      <div class="faq-a"><p>常见的加载慢原因包括当前网络带宽不足、同时使用的设备较多、以及清晰度选项设置过高。可以尝试降低清晰度、关闭其他占用网络的程序，或者更换网络环境后再重新打开内容。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">收藏和点赞的数据会保留吗？<span class="plus" aria-hidden="true">＋</span></button>
+      <div class="faq-a"><p>本页面的点赞与收藏状态保存在你的浏览器本地，用于标记感兴趣的条目标记。清除浏览器浏览数据后，这些状态需要重新点击设置。它们仅作为个人使用记录，不涉及任何账号信息。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">移动端追剧需要注意什么？<span class="plus" aria-hidden="true">＋</span></button>
+      <div class="faq-a"><p>移动端应优先使用稳定的无线网络，并留意流量消耗。观看前可先查看单集时长，安排在通勤或休息时段。同时建议开启系统护眼模式，控制连续观看时间。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">如何判断内容是否值得花时间看完？<span class="plus" aria-hidden="true">＋</span></button>
+      <div class="faq-a"><p>可以先看前两集的节奏与人物设定，再决定是否继续。对于篇幅较长的剧集，按题材与创作者过往作品风格判断会更高效。合理利用试看片段，能明显降低踩坑概率。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">页面上的分类标签有什么用？<span class="plus" aria-hidden="true">＋</span></button>
+      <div class="faq-a"><p>分类标签用于快速缩小范围。点击某个题材标签后，只有对应类别的内容会显示出来，配合搜索框还能进一步精确匹配。点击“全部”即可恢复完整清单。</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>libvio免费追剧入口</h3>
+      <p>本页面以剧集资讯整理、观看指引与设备建议为核心内容，帮助用户更高效地规划日常追剧安排。所有内容仅供信息参考。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#home">首页</a></li>
+        <li><a href="#guide">追剧指引</a></li>
+        <li><a href="#shows">热剧速览</a></li>
+        <li><a href="#genre">题材分类</a></li>
+        <li><a href="#device">设备建议</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>内容方向</h3>
+      <ul>
+        <li><a href="#genre">都市情感内容解析</a></li>
+        <li><a href="#genre">悬疑推理观看技巧</a></li>
+        <li><a href="#device">大屏观影设备搭配</a></li>
+        <li><a href="#guide">追剧时间管理建议</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copy">
+    <span>© 2026 libvio免费追剧入口 · 内容参考与体验指引</span>
+    <span>更新日期：2026 年 12 月 3 日</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"libvio免费追剧入口",
+  "url":"https://www.libvio-guide.example/",
+  "description":"libvio免费追剧入口相关资讯与观看指引，涵盖剧集题材、设备建议与常见问题解答。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"libvio免费追剧入口内容中心"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('menuToggle');
+  var links=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕':'☰';
+  });
+  var navAnchors=links.querySelectorAll('a');
+  navAnchors.forEach(function(a){
+    a.addEventListener('click',function(){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰';
+      navAnchors.forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchBox=document.getElementById('searchBox');
+  var chips=document.querySelectorAll('.chip');
+  var items=Array.prototype.slice.call(document.querySelectorAll('#showList .media-item'));
+  var emptyNote=document.getElementById('emptyNote');
+  var currentTag='all';
+
+  function applyFilter(){
+    var kw=searchBox.value.trim().toLowerCase();
+    var visible=0;
+    items.forEach(function(item){
+      var tagOk=(currentTag==='all')||(item.getAttribute('data-tag')===currentTag);
+      var text=(item.getAttribute('data-key')+' '+item.textContent).toLowerCase();
+      var kwOk=(kw==='')||(text.indexOf(kw)>-1);
+      var show=tagOk&&kwOk;
+      item.style.display=show?'':'none';
+      if(show){visible++;}
+    });
+    emptyNote.style.display=visible===0?'block':'none';
+  }
+  searchBox.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      var n=parseInt(b.textContent,10);
+      if(btn.classList.toggle('liked')){
+        b.textContent=n+1;
+      }else{
+        b.textContent=n-1;
+      }
+    });
+  });
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent='已收藏';
+        showToast('已加入收藏清单');
+      }else{
+        btn.textContent='收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var answer=item.querySelector('.faq-a');
+      var opened=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',opened?'true':'false');
+      answer.style.maxHeight=opened?answer.scrollHeight+'px':'0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.pageYOffset>360){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
