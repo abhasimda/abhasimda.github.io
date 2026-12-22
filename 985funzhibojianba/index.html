@@ -1,0 +1,998 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>985fun直播间_高校主题互动直播_校园陪伴直播社区</title>
+<meta name="description" content="985fun直播间是高校主题互动直播社区，提供校园陪伴直播、学习自习室直播、社团才艺连麦与新生答疑回放，实时互动、公开排期，欢迎加入。">
+<meta name="keywords" content="985fun直播间,高校直播,校园陪伴直播,自习室直播,社团连麦,新生答疑">
+<meta name="theme-color" content="#1f3a93">
+<link rel="canonical" href="https://www.985fun-live.example/">
+<meta property="og:title" content="985fun直播间_高校主题互动直播_校园陪伴直播社区">
+<meta property="og:description" content="高校主题互动直播社区，校园陪伴直播、自习室直播、社团连麦与新生答疑，实时互动与公开排期。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "985fun直播间",
+  "alternateName": "985fun 校园互动直播",
+  "url": "https://www.985fun-live.example/",
+  "inLanguage": "zh-CN",
+  "description": "高校主题互动直播社区，包含校园陪伴直播、自习室直播、社团才艺连麦与新生答疑回放。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "985fun直播间",
+    "url": "https://www.985fun-live.example/",
+    "logo": "https://www.985fun-live.example/logo.png",
+    "sameAs": ["https://www.985fun-live.example/about"]
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.985fun-live.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f3a93;
+  --brand-2:#3f6fd8;
+  --brand-3:#8fb4ff;
+  --accent:#f2a541;
+  --accent-2:#e07b39;
+  --ink:#182437;
+  --ink-2:#3c4a60;
+  --muted:#6b7a92;
+  --bg:#f4f7fc;
+  --bg-2:#e9eff9;
+  --card:#ffffff;
+  --line:#dbe3f0;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,36,55,.10);
+  --shadow-sm:0 4px 14px rgba(24,36,55,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.3;letter-spacing:.2px;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2.05rem)}
+h3{font-size:clamp(1.1rem,1.7vw,1.32rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部进度与导航 */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.16rem;color:var(--brand);letter-spacing:.5px}
+.logo:hover{text-decoration:none;color:var(--brand-2)}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--brand-3));
+  color:#fff;display:grid;place-items:center;font-size:.86rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,58,147,.32);
+}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.42rem .72rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:background .2s,color .2s,transform .2s;
+}
+.nav-links a:hover{background:var(--bg-2);color:var(--brand);text-decoration:none;transform:translateY(-1px)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;gap:.3rem;background:var(--bg-2);border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .75rem}
+.search-box input{border:0;background:transparent;outline:none;font-size:.92rem;width:9.5rem;color:var(--ink);font-family:inherit}
+.search-box button{
+  border:0;cursor:pointer;font-family:inherit;font-weight:700;font-size:.85rem;
+  background:var(--brand);color:#fff;border-radius:999px;padding:.34rem .78rem;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-2)}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:40px;cursor:pointer;padding:0;font-size:0;position:relative;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(150deg,#16295f 0%,#1f3a93 45%,#3f6fd8 100%);color:#fff}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(700px 380px at 82% 12%,rgba(143,180,255,.45),transparent 65%),
+             radial-gradient(560px 320px at 8% 88%,rgba(242,165,65,.32),transparent 62%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.8rem}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.28rem .8rem;border-radius:999px;letter-spacing:.5px;
+}
+.hero h1{font-size:clamp(1.85rem,4.2vw,3.05rem);margin:.9rem 0 .8rem;color:#fff}
+.hero h1 em{font-style:normal;color:#ffd894}
+.hero p.lead{font-size:clamp(1rem,1.3vw,1.12rem);color:#e6edfb;max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;font-family:inherit;
+  border-radius:12px;padding:.72rem 1.25rem;font-weight:700;font-size:.96rem;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#3a2405;box-shadow:0 8px 22px rgba(242,165,65,.35)}
+.btn-primary:hover{background:#ffb857;color:#3a2405;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-line{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-line:hover{background:var(--bg-2);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.2)}
+.hero-stats div{min-width:104px}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.84rem;color:#c9d7f6}
+.hero-art{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 24px 60px rgba(8,16,40,.42);background:#0e1c3d;
+}
+.hero-art img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.hero-art figcaption{font-size:.8rem;color:#c9d7f6;padding:.55rem .9rem;background:rgba(9,17,40,.6)}
+
+/* 通用 section */
+section{padding:3.4rem 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head p{color:var(--muted);margin-bottom:0}
+.kicker{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--brand-2);text-transform:uppercase;margin-bottom:.35rem}
+.bg-alt{background:linear-gradient(180deg,#ffffff, var(--bg-2))}
+.bg-white{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 分类标签筛选 */
+.tagbar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.9rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:.2s;
+}
+.tag:hover{border-color:var(--brand-3);color:var(--brand);transform:translateY(-1px)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,58,147,.26)}
+.result-hint{font-size:.86rem;color:var(--muted);margin-bottom:.9rem}
+.result-hint strong{color:var(--brand)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card-media{position:relative;overflow:hidden;background:var(--bg-2)}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(24,36,55,.82);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.badge.live{background:var(--accent-2)}
+.badge.live::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#fff;margin-right:.35rem;animation:pulse 1.4s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.75)}}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.04rem}
+.card-body p{margin:0;color:var(--muted);font-size:.92rem}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.meta span{display:inline-flex;align-items:center;gap:.3rem}
+.card-actions{display:flex;gap:.5rem;padding:0 1.1rem 1.05rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;
+  font-family:inherit;font-size:.84rem;font-weight:700;color:var(--ink-2);padding:.4rem .68rem;
+  display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.mini:hover{border-color:var(--brand-3);color:var(--brand);transform:translateY(-1px)}
+.mini.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini.saved{background:#fff4e2;border-color:var(--accent);color:var(--accent-2)}
+.no-result{
+  display:none;text-align:center;padding:2.2rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);background:#fff;margin-bottom:1rem;
+}
+.no-result.show{display:block}
+
+/* 时间表 */
+.schedule{display:grid;gap:.7rem}
+.slot{
+  display:grid;grid-template-columns:7.2rem 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand-2);
+  border-radius:14px;padding:.9rem 1.1rem;transition:box-shadow .25s,transform .25s;
+}
+.slot:hover{box-shadow:var(--shadow-sm);transform:translateX(3px)}
+.slot time{font-weight:800;color:var(--brand);font-size:1rem}
+.slot h3{margin:0;font-size:1rem}
+.slot p{margin:0;font-size:.88rem;color:var(--muted)}
+.slot .pill{font-size:.78rem;font-weight:700;padding:.22rem .62rem;border-radius:999px;background:var(--bg-2);color:var(--brand)}
+.slot.now{border-left-color:var(--accent-2)}
+.slot.now .pill{background:#fdece0;color:var(--accent-2)}
+
+/* 数据与特色 */
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:.25s}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.feature .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.2rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;margin-bottom:.85rem;
+}
+.feature h3{margin-bottom:.35rem;font-size:1.05rem}
+.feature p{color:var(--muted);font-size:.92rem;margin:0}
+
+/* 双栏内容块 */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.split-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:var(--bg-2);color:var(--brand);font-weight:800;font-size:.82rem;display:grid;place-items:center;margin-top:.18rem;
+}
+
+/* 问答 */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.qa{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s}
+.qa.open{border-color:var(--brand-3);box-shadow:var(--shadow-sm)}
+.qa-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;
+  font-size:1rem;font-weight:700;color:var(--ink);padding:.95rem 1.1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.qa-q:hover{color:var(--brand)}
+.qa-q .arrow{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--bg-2);color:var(--brand);display:grid;place-items:center;font-size:.8rem;font-weight:800;transition:transform .25s}
+.qa.open .qa-q .arrow{transform:rotate(45deg);background:var(--brand);color:#fff}
+.qa-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.1rem}
+.qa.open .qa-a{max-height:420px;padding-bottom:1rem}
+.qa-a p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* 引言/点评 */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.voice{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;display:flex;flex-direction:column;gap:.7rem}
+.voice .quote{font-size:.95rem;color:var(--ink-2);margin:0}
+.voice .who{display:flex;align-items:center;gap:.65rem;margin-top:auto}
+.avatar{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--brand-3),var(--brand));color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;flex:0 0 auto}
+.who b{display:block;font-size:.92rem}
+.who span{font-size:.8rem;color:var(--muted)}
+
+/* 加入/CTA */
+.cta{
+  background:linear-gradient(140deg,#16295f,#1f3a93 55%,#3f6fd8);
+  color:#fff;border-radius:22px;padding:2.4rem;display:grid;grid-template-columns:1.15fr .85fr;
+  gap:2rem;align-items:center;box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:#dbe6fb;margin-bottom:0}
+.cta form{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta input[type=email]{
+  flex:1 1 12rem;min-width:0;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:12px;padding:.72rem .9rem;font-family:inherit;font-size:.94rem;outline:none;
+}
+.cta input[type=email]::placeholder{color:#c3d3f5}
+.cta input[type=email]:focus{border-color:#fff;background:rgba(255,255,255,.2)}
+.form-msg{font-size:.85rem;color:#ffd894;margin-top:.5rem;min-height:1.2em}
+
+/* 页脚 */
+footer{background:#101c38;color:#c2cfe9;padding:2.6rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem;font-size:.9rem}
+footer a{color:#c2cfe9}
+footer a:hover{color:#ffd894}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#93a5c9}
+
+/* 浮动元素 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:14px;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(31,58,147,.42);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#16295f;color:#fff;padding:.62rem 1.15rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  box-shadow:0 12px 30px rgba(16,28,56,.4);transition:.28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式断点 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+  .hero-art{order:-1}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .voices{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr;padding:2rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.98rem}
+  .nav-links{
+    display:none;position:absolute;left:4vw;right:4vw;top:100%;flex-direction:column;
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:.5rem;
+    box-shadow:var(--shadow);gap:.15rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{width:100%}
+  .burger{display:block}
+  .nav{position:relative}
+  .search-box{display:none}
+  section{padding:2.4rem 0}
+  .grid-3,.grid-2,.grid-4,.voices{grid-template-columns:1fr}
+  .slot{grid-template-columns:1fr;gap:.35rem}
+  .slot .pill{justify-self:start}
+  .hero-stats{gap:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .cta{padding:1.5rem;border-radius:18px}
+}
+@media (max-width:420px){
+  .logo span{font-size:1rem}
+  .hero-stats b{font-size:1.28rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container nav">
+    <a class="logo" href="#top" aria-label="985fun直播间 首页">
+      <span class="logo-mark" aria-hidden="true">985</span>
+      <span>985fun直播间</span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a class="active" href="#top">首页</a></li>
+        <li><a href="#live">热门直播</a></li>
+        <li><a href="#schedule">直播排期</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#voices">观众点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <form class="search-box" id="searchForm" role="search" aria-label="搜索直播间">
+        <input type="search" id="searchInput" placeholder="搜索直播 / 话题" aria-label="搜索直播或话题">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">高校主题 · 实时互动 · 公开排期</span>
+        <h1 id="heroTitle">985fun直播间：把校园的<em>自习、才艺与陪伴</em>搬进同一间直播间</h1>
+        <p class="lead">985fun直播间是一家面向高校学生与准新生的互动直播社区。我们固定开设自习陪伴、社团才艺连麦、备考答疑与新生报到答疑四类栏目，所有公开场次提前七日排期，回放完整留存，让每一次进入直播间的人都能找到与自己节奏匹配的陪伴。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#live">查看正在直播</a>
+          <a class="btn btn-ghost" href="#schedule">今晚排期</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>286</b><span>累计公开场次</span></div>
+          <div><b>148</b><span>在册直播伙伴</span></div>
+          <div><b>7 天</b><span>排期提前公示</span></div>
+          <div><b>99.2%</b><span>回放留存完整率</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=70" alt="985fun直播间自习陪伴场次中，几位大学生围坐长桌使用电脑交流学习" width="1200" height="800" loading="eager">
+        <figcaption>自习陪伴场：长桌围坐、白噪音伴读，全程静音互动。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 热门直播 -->
+  <section id="live" class="bg-alt" aria-labelledby="liveTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">HOT ROOMS</span>
+        <h2 id="liveTitle">985fun直播间本周热门场次</h2>
+        <p>以下场次由平台编辑每日复核，包含自习陪伴、社团连麦、备考答疑与新生答疑四类。点击标签可快速筛选，喜欢请点亮爱心，方便下次在收藏里找到。</p>
+      </div>
+
+      <div class="tagbar" role="group" aria-label="直播分类筛选">
+        <button class="tag" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tag" data-filter="study" aria-pressed="false">自习陪伴</button>
+        <button class="tag" data-filter="club" aria-pressed="false">社团连麦</button>
+        <button class="tag" data-filter="exam" aria-pressed="false">备考答疑</button>
+        <button class="tag" data-filter="freshman" aria-pressed="false">新生答疑</button>
+      </div>
+
+      <p class="result-hint" id="resultHint">当前展示 <strong>8</strong> 个场次。</p>
+      <div class="no-result" id="noResult">没有找到匹配的场次，换个关键词试试，例如「自习」「连麦」「答疑」。</div>
+
+      <div class="grid grid-4" id="roomGrid">
+
+        <article class="card" data-cat="study" data-key="自习 陪伴 冬夜 长桌 白噪音">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=70" alt="985fun直播间自习陪伴场，书桌上的台灯与笔记" width="800" height="500" loading="lazy">
+            <span class="badge live">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>冬夜长桌自习室·第 42 期</h3>
+            <p>三小时静音伴读，整点报时与休息提示，适合期末周冲刺。</p>
+            <div class="meta"><span>主理人 林一舟</span><span>1,286 在看</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like" aria-pressed="false">♡ 喜欢 <b class="num">312</b></button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="club" data-key="社团 连麦 吉他 民谣 才艺">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=800&q=70" alt="985fun直播间社团才艺连麦场，吉他手正在调试乐器" width="800" height="500" loading="lazy">
+            <span class="badge live">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>民谣社团·晚间连麦弹唱会</h3>
+            <p>六个社团轮番连麦，弹幕点歌，场末开放自由发言。</p>
+            <div class="meta"><span>主理人 沈知行</span><span>964 在看</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like" aria-pressed="false">♡ 喜欢 <b class="num">228</b></button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="exam" data-key="备考 答疑 考研 复试 经验">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=70" alt="985fun直播间备考答疑场，桌面摊开的复习资料与笔记本" width="800" height="500" loading="lazy">
+            <span class="badge">今晚 20:00</span>
+          </div>
+          <div class="card-body">
+            <h3>复试口语答疑·一小时速通</h3>
+            <p>三所高校在读生分享自我介绍结构，现场抽查抽题。</p>
+            <div class="meta"><span>主理人 顾南乔</span><span>已预约 742</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like" aria-pressed="false">♡ 喜欢 <b class="num">176</b></button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="freshman" data-key="新生 答疑 报到 选课 宿舍">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=70" alt="985fun直播间新生答疑场，两位学生志愿者在校园内交流" width="800" height="500" loading="lazy">
+            <span class="badge">明晚 19:30</span>
+          </div>
+          <div class="card-body">
+            <h3>新生报到答疑·行李与选课</h3>
+            <p>讲清报到流程、宿舍配置与选课系统操作要点。</p>
+            <div class="meta"><span>主理人 苏文清</span><span>已预约 513</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like" aria-pressed="false">♡ 喜欢 <b class="num">141</b></button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="study" data-key="自习 陪伴 晨读 英语 打卡">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=70" alt="985fun直播间晨读陪伴场，打开的英文书与便签纸" width="800" height="500" loading="lazy">
+            <span class="badge">周六 08:00</span>
+          </div>
+          <div class="card-body">
+            <h3>清晨六十分钟·英语晨读打卡</h3>
+            <p>跟读、复述与词汇速记，连麦纠音，结束后发放打卡凭证。</p>
+            <div class="meta"><span>主理人 何舒意</span><span>已预约 398</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like" aria-pressed="false">♡ 喜欢 <b class="num">119</b></button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="club" data-key="社团 连麦 街舞 排练 才艺">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1547036967-23d11aacaee0?auto=format&fit=crop&w=800&q=70" alt="985fun直播间街舞社团连麦场，排练厅镜面与舞者身影" width="800" height="500" loading="lazy">
+            <span class="badge">周日 20:00</span>
+          </div>
+          <div class="card-body">
+            <h3>街舞社团·排练开放日直播</h3>
+            <p>编排拆解与慢速教学，观众可投屏跳槽挑战副歌段。</p>
+            <div class="meta"><span>主理人 郑清和</span><span>已预约 465</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like" aria-pressed="false">♡ 喜欢 <b class="num">203</b></button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="exam" data-key="备考 答疑 实验 论文 开题">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="985fun直播间论文开题答疑场，笔记本电脑屏幕显示数据图表" width="800" height="500" loading="lazy">
+            <span class="badge">周三 21:00</span>
+          </div>
+          <div class="card-body">
+            <h3>开题报告问答会·选题拆解</h3>
+            <p>从研究问题到技术路线，逐条回应弹幕里的选题困惑。</p>
+            <div class="meta"><span>主理人 白致远</span><span>已预约 337</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like" aria-pressed="false">♡ 喜欢 <b class="num">98</b></button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="freshman" data-key="新生 答疑 社团 生活 打气">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=70" alt="985fun直播间新生社交答疑场，几位新生在校园草坪上聊天" width="800" height="500" loading="lazy">
+            <span class="badge">周四 19:00</span>
+          </div>
+          <div class="card-body">
+            <h3>新生社交答疑·社团怎么选</h3>
+            <p>零基础入会建议、时间投入预估，以及学长学姐踩坑提醒。</p>
+            <div class="meta"><span>主理人 温如许</span><span>已预约 289</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like" aria-pressed="false">♡ 喜欢 <b class="num">156</b></button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 排期 -->
+  <section id="schedule" class="bg-white" aria-labelledby="scheduleTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">SCHEDULE</span>
+        <h2 id="scheduleTitle">985fun直播间今日与本周排期</h2>
+        <p>排期以北京时间标注，变动会在开播前两小时于站内公告栏更新。标识「进行中」的场次可扫码进入互动聊天区。</p>
+      </div>
+      <div class="schedule">
+        <div class="slot now">
+          <time datetime="2026-12-03T20:30+08:00">今天 20:30</time>
+          <div>
+            <h3>自习室陪伴·期末冲刺时段</h3>
+            <p>静音连麦，每 50 分钟一次休息提示，末段开放提问。</p>
+          </div>
+          <span class="pill">进行中</span>
+        </div>
+        <div class="slot">
+          <time datetime="2026-12-04T08:30+08:00">明天 08:30</time>
+          <div>
+            <h3>清晨英语晨读与跟读纠音</h3>
+            <p>适合通勤与早课前观看，回放附纠音要点字幕。</p>
+          </div>
+          <span class="pill">可预约</span>
+        </div>
+        <div class="slot">
+          <time datetime="2026-12-04T19:30+08:00">明天 19:30</time>
+          <div>
+            <h3>新生报到答疑·行李与选课</h3>
+            <p>报到清单、宿舍配置、选课系统演示与退改说明。</p>
+          </div>
+          <span class="pill">可预约</span>
+        </div>
+        <div class="slot">
+          <time datetime="2026-12-05T20:00+08:00">周六 20:00</time>
+          <div>
+            <h3>社团才艺连麦·民谣专场</h3>
+            <p>六组社团轮播，弹幕点歌，观众可申请上麦合唱。</p>
+          </div>
+          <span class="pill">可预约</span>
+        </div>
+        <div class="slot">
+          <time datetime="2026-12-06T21:00+08:00">周日 21:00</time>
+          <div>
+            <h3>备考复盘与错题拆解</h3>
+            <p>现场拆解三道典型错题，讲清思路而非直接给答案。</p>
+          </div>
+          <span class="pill">可预约</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 特色 -->
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">WHY US</span>
+        <h2 id="featuresTitle">为什么高校学生会选择 985fun直播间</h2>
+        <p>我们不做花哨的榜单，也不卖焦虑。平台只关心三件事：场次是否公开、互动是否友好、回放是否留得住。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◷</div>
+          <h3>排期公开，不吊胃口</h3>
+          <p>所有公开场次提前七日排期，临时调整需在开播前两小时公告，避免观众白等。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">☰</div>
+          <h3>弹幕有秩序</h3>
+          <p>关键词过滤与举报双通道，管理员线上一键静音。答疑场优先显示问题类弹幕。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⟲</div>
+          <h3>回放完整留存</h3>
+          <p>除涉及个人信息的内容外，回放保留完整对话脉络，方便错过直播的人补看重点段。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>笔记本与时间轴</h3>
+          <p>自习场次自动生成时段标记，回看时可跳转到休息提示与重点答疑时间点。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">☂</div>
+          <h3>未成年人保护</h3>
+          <p>连麦需实名认证，夜间时段关闭付费送礼入口，举报 30 分钟内响应。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>低门槛开播</h3>
+          <p>手机端即可开播，支持双人连麦与屏幕共享，社团活动无需额外采购设备。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 双栏内容 -->
+  <section class="bg-white" aria-labelledby="aboutTitle">
+    <div class="container split">
+      <div>
+        <span class="kicker">ABOUT THE ROOM</span>
+        <h2 id="aboutTitle">985fun直播间如何运转一档校园栏目</h2>
+        <p>一场直播能不能让人待得住，取决于前期准备。985fun直播间的每档栏目在开播前都会完成三步：选题登记、内容大纲与互动规则说明。选题登记明确这场要解决的问题，比如「期末如何安排三小时专注」，大纲把内容切成可执行的段落，互动规则则提前告知观众什么时候可以提问、什么时候保持安静。</p>
+        <p>在直播过程中，主理人会按固定节奏分段：开场两分钟说明本期目的，中段以内容为主并插播一次观众提示，末段开放提问与控制时间。这样的结构让自习类场次保持安静，也让人群答疑场次不跑题。</p>
+        <ul class="checklist">
+          <li>开播前 24 小时发布大纲，观众可提前留言提单。</li>
+          <li>连麦前核验身份，避免无关人员打断答疑。</li>
+          <li>直播后 12 小时内更新回放与时间轴标记。</li>
+          <li>每月一次公开复盘，公布场次数与举报处理结果。</li>
+        </ul>
+      </div>
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=70" alt="985fun直播间后台准备场景，工作人员在电脑前核对直播大纲与时间轴" width="900" height="640" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 点评 -->
+  <section id="voices" class="bg-alt" aria-labelledby="voicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">REVIEWS</span>
+        <h2 id="voicesTitle">来自观众的点评与使用感受</h2>
+        <p>以下点评由观众在直播结束后填写，经平台匿名处理后展示。我们更看重具体描述，而不是简单的「好看」。</p>
+      </div>
+      <div class="voices">
+        <figure class="voice">
+          <p class="quote">「冬夜自习场特别适合我这种一个人学不下去的人。整点报时和休息提示很实用，不会一味压着人硬撑。」</p>
+          <figcaption class="who">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <span><b>陈同学</b><span>大三 · 自习陪伴常驻观众</span></span>
+          </figcaption>
+        </figure>
+        <figure class="voice">
+          <p class="quote">「复试口语答疑那场，主理人没有直接给我答案，而是先问我的经历，再一起改自我介绍，感觉更扎实。」</p>
+          <figcaption class="who">
+            <span class="avatar" aria-hidden="true">李</span>
+            <span><b>李同学</b><span>大四 · 备考答疑观众</span></span>
+          </figcaption>
+        </figure>
+        <figure class="voice">
+          <p class="quote">「新生报到答疑帮我把行李清单和选课顺序都理顺了，直播回放我是开二倍速看的，重点标记很方便。」</p>
+          <figcaption class="who">
+            <span class="avatar" aria-hidden="true">周</span>
+            <span><b>周同学</b><span>准新生 · 答疑场观众</span></span>
+          </figcaption>
+        </figure>
+        <figure class="voice">
+          <p class="quote">「我们在社团连麦场做了第一次公开排练，弹幕氛围很好，有人点歌也有人给编排建议。」</p>
+          <figcaption class="who">
+            <span class="avatar" aria-hidden="true">郑</span>
+            <span><b>郑同学</b><span>街舞社团 · 连麦主理人</span></span>
+          </figcaption>
+        </figure>
+        <figure class="voice">
+          <p class="quote">「举报反馈真的会处理，之前弹幕里有人刷广告，点完之后很快就不见了，这点让人放心。」</p>
+          <figcaption class="who">
+            <span class="avatar" aria-hidden="true">何</span>
+            <span><b>何同学</b><span>大二 · 晨读场观众</span></span>
+          </figcaption>
+        </figure>
+        <figure class="voice">
+          <p class="quote">「开播门槛低，我们小社团没有摄像机，用手机加一个补光灯就完成了首播，回放也够清楚。」</p>
+          <figcaption class="who">
+            <span class="avatar" aria-hidden="true">苏</span>
+            <span><b>苏同学</b><span>摄影社团 · 连麦主理人</span></span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-white" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于 985fun直播间的常见问题</h2>
+        <p>点击问题可展开答案。若仍有疑问，可通过页面底部联系方式留言，我们会在一个工作日内回复。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="qa">
+          <button class="qa-q" aria-expanded="false">观看直播需要注册账号吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="qa-a"><p>观看公开场次无需注册，直接进入即可。若需要发送弹幕、申请连麦或保存收藏，则需要完成一次手机号验证。注册后可同步收藏与预约提醒，换设备也能找回。</p></div>
+        </div>
+        <div class="qa">
+          <button class="qa-q" aria-expanded="false">错过直播还能补看吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="qa-a"><p>可以。所有公开场次在结束后 12 小时内上传回放，并附带时间轴标记。涉及个人隐私的内容会做剪辑处理，删除片段会在公告中说明。</p></div>
+        </div>
+        <div class="qa">
+          <button class="qa-q" aria-expanded="false">如何申请成为连麦主理人？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="qa-a"><p>在「加入我们」区域提交申请即可，需要说明你想做的栏目方向、预计时长与过往经验。审核通过后，平台会安排一次 15 分钟的开播测试，确认设备与互动规则后加入排期。</p></div>
+        </div>
+        <div class="qa">
+          <button class="qa-q" aria-expanded="false">直播中遇到骚扰或广告怎么办？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="qa-a"><p>在弹幕旁点击举报按钮，选择对应类型并提交，系统会自动记录上下文。管理员在 30 分钟内响应，确认后可对账号禁言或移出直播间。涉及人身攻击的内容会一并备份供后续核查。</p></div>
+        </div>
+        <div class="qa">
+          <button class="qa-q" aria-expanded="false">新生答疑场的内容会长期有效吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="qa-a"><p>答疑场会随学校安排变化而更新。我们会标注每期内容的适用学期，旧回放仍然可看，但页面顶部会提示「内容可能已更新」，避免照搬过期信息。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">加入 985fun直播间，把下一场排进日历</h2>
+          <p>留下邮箱，我们会在每周一早上发送当周排期与新栏目预告。也可以直接在站内预约场次，开播前十五分钟提醒。如果你有想做的栏目，欢迎写信告诉我们选题。</p>
+        </div>
+        <div>
+          <form id="joinForm" novalidate>
+            <label for="joinEmail" class="sr-only" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input type="email" id="joinEmail" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+            <button type="submit" class="btn btn-primary">订阅排期</button>
+          </form>
+          <p class="form-msg" id="joinMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>985fun直播间</h3>
+        <p style="font-size:.9rem;color:#9fb2d4;margin:0">高校主题互动直播社区。以公开排期、友好互动与完整回放，陪伴每一次专注、每一次排练与每一次提问。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#live">热门直播</a></li>
+          <li><a href="#schedule">直播排期</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#voices">观众点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与规则</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">申请开播</a></li>
+          <li><a href="#features">举报与安全</a></li>
+          <li><a href="#aboutTitle">栏目制作说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>邮箱 hello@985fun-live.example</li>
+          <li>值班时间 周一至周日 09:00-23:00</li>
+          <li>公告栏每周一更新排期</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 985fun直播间 · 保留所有权利</span>
+      <span>页面更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 分类筛选 */
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#roomGrid .card'));
+  var resultHint = document.getElementById('resultHint');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultHint.innerHTML = '当前展示 <strong>' + visible + '</strong> 个场次。';
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  tags.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeFilter = btn.dataset.filter;
+      tags.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* 搜索 */
+  var searchInput = document.getElementById('searchInput');
+  var searchForm = document.getElementById('searchForm');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var q = searchInput.value.trim();
+    if(q){
+      document.getElementById('live').scrollIntoView({behavior:'smooth', block:'start'});
+      showToast(q ? '已筛选包含「' + q + '」的场次' : '请输入关键词');
+    } else {
+      applyFilter();
+      showToast('已显示全部场次');
+    }
+  });
+  searchInput.addEventListener('input', function(){ if(searchInput.value.trim()===''){ applyFilter(); } });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(pressed){
+        numEl.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        btn.firstChild.nodeValue = '♡ 喜欢 ';
+      } else {
+        numEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        btn.firstChild.nodeValue = '♥ 已喜欢 ';
+        showToast('已为该场次点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.classList.toggle('saved', !saved);
+      btn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      showToast(saved ? '已取消收藏' : '已收藏，可在个人中心查看');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .qa').forEach(function(qa){
+    var q = qa.querySelector('.qa-q');
+    q.addEventListener('click', function(){
+      var open = qa.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var joinForm = document.getElementById('joinForm');
+  var joinEmail = document.getElementById('joinEmail');
+  var joinMsg = document.getElementById('joinMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = joinEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      joinMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      joinEmail.focus();
+      return;
+    }
+    joinMsg.textContent = '订阅成功，每周一排期将发送至 ' + v + '。';
+    joinEmail.value = '';
+    showToast('订阅成功，已加入排期邮件列表');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['top','live','schedule','features','voices','faq','join'];
+  var navA = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navA.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
